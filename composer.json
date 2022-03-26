@@ -19,7 +19,7 @@
     "squizlabs/php_codesniffer": "~2.0",
     "phpmd/phpmd" : "2.2.1",
     "ciaranmcnulty/phpspec-typehintedmethods": "*",
-    "phpunit/phpunit": "4.5.*",
+    "phpunit/phpunit": "4.5.* || 4.8.*",
     "symfony/console": "~2.7"
   },
   "require": {
